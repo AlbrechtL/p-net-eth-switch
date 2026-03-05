@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GSDML xmlns="http://www.profibus.com/GSDML/2003/11/DeviceProfile"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.profibus.com/GSDML/2003/11/DeviceProfile GSDML-DeviceProfile-V2.4.xsd"
+       SchemaVersion="2.4"
+       ProfileHeaderVersion="1.0"
+       CreationDate="2026-03-05"
+       ModificationDate="2026-03-05"
+       VendorName="GenericVendor"
+       VendorID="0xFEED">
+
+  <ProfileHeader>
+    <ProfileIdentification>PROFINET Device Profile</ProfileIdentification>
+    <ProfileRevision>1.0</ProfileRevision>
+    <ProfileName>ManagedSwitchMVP</ProfileName>
+    <ProfileSource>p-net-eth-switch</ProfileSource>
+  </ProfileHeader>
+
+  <DeviceIdentity VendorID="0xFEED" DeviceID="0xBE01" />
+
+  <DeviceFunction>
+    <Family MainFamily="Network Components" ProductFamily="Managed Switch" />
+  </DeviceFunction>
+
+  <ApplicationProcess>
+    <DeviceAccessPointList>
+      <DeviceAccessPointItem ID="DAP1"
+                             PNIO_Version="V2.4"
+                             ModuleIdentNumber="0x00000001"
+                             PhysicalSlots="0..0"
+                             MinDeviceInterval="32"
+                             DNS_CompatibleName="managed-switch-mvp"
+                             ObjectUUID_LocalIndex="1">
+        <ModuleInfo>
+          <Name TextId="TXT_DAP_NAME" />
+          <InfoText TextId="TXT_DAP_INFO" />
+        </ModuleInfo>
+      </DeviceAccessPointItem>
+    </DeviceAccessPointList>
+  </ApplicationProcess>
+
+  <ExternalTextList>
+    <PrimaryLanguage>
+      <Text TextId="TXT_DAP_NAME" Value="Managed Switch DAP (MVP)" />
+      <Text TextId="TXT_DAP_INFO" Value="Discovery and DCP name/IP assignment MVP" />
+    </PrimaryLanguage>
+  </ExternalTextList>
+
+</GSDML>

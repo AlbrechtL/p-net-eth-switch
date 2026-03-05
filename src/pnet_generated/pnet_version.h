@@ -1,0 +1,9 @@
+#ifndef PNET_VERSION_H
+#define PNET_VERSION_H
+
+#define PNET_VERSION_MAJOR 1
+#define PNET_VERSION_MINOR 0
+#define PNET_VERSION_PATCH 0
+#define PNET_VERSION "1.0.0-local"
+
+#endif /* PNET_VERSION_H */

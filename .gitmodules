@@ -1,0 +1,3 @@
+[submodule "external/p-net"]
+	path = external/p-net
+	url = https://github.com/rtlabs-com/p-net.git
