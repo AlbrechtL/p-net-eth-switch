@@ -12,6 +12,10 @@ typedef struct pn_app
    uint32_t tick_us;
 } pn_app_t;
 
+int pn_app_build_cfg (
+   pnet_cfg_t * cfg,
+   const char * main_interface,
+   uint8_t num_ports);
 int pn_app_init (pn_app_t * app, const char * main_interface, uint8_t num_ports);
 void pn_app_periodic (pn_app_t * app);
 void pn_app_show (pn_app_t * app);

@@ -1,4 +1,5 @@
 #include "pn_app.h"
+#include "pn_ids.h"
 
 #include <signal.h>
 #include <stdint.h>
@@ -36,7 +37,7 @@ int main (int argc, char * argv[])
    signal (SIGINT, on_signal);
    signal (SIGTERM, on_signal);
 
-   if (pn_app_init (&app, interface_name, 1) != 0)
+   if (pn_app_init (&app, interface_name, PN_DEFAULT_NUM_PORTS) != 0)
    {
       fprintf (stderr, "Failed to initialize PROFINET endpoint\n");
       return EXIT_FAILURE;

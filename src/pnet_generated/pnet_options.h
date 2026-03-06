@@ -3,7 +3,7 @@
 
 #define PNET_OPTION_FAST_STARTUP 0
 #define PNET_OPTION_PARAMETER_SERVER 0
-#define PNET_OPTION_IR 0
+#define PNET_OPTION_IR 1
 #define PNET_OPTION_SR 0
 #define PNET_OPTION_REDUNDANCY 0
 #define PNET_OPTION_AR_VENDOR_BLOCKS 0
@@ -31,5 +31,53 @@
 #define PNET_MAX_DIRECTORYPATH_SIZE 256
 #define PNET_MAX_FILENAME_SIZE 64
 #define PNET_MAX_PORT_DESCRIPTION_SIZE 64
+
+#ifndef LOG_LEVEL
+#define LOG_LEVEL (LOG_LEVEL_INFO)
+#endif
+
+#ifndef PF_ETH_LOG
+#define PF_ETH_LOG (LOG_STATE_ON)
+#endif
+
+#ifndef PF_LLDP_LOG
+#define PF_LLDP_LOG (LOG_STATE_ON)
+#endif
+
+#ifndef PF_SNMP_LOG
+#define PF_SNMP_LOG (LOG_STATE_ON)
+#endif
+
+#ifndef PF_CPM_LOG
+#define PF_CPM_LOG (LOG_STATE_ON)
+#endif
+
+#ifndef PF_PPM_LOG
+#define PF_PPM_LOG (LOG_STATE_ON)
+#endif
+
+#ifndef PF_DCP_LOG
+#define PF_DCP_LOG (LOG_STATE_ON)
+#endif
+
+#ifndef PF_RPC_LOG
+#define PF_RPC_LOG (LOG_STATE_ON)
+#endif
+
+#ifndef PF_ALARM_LOG
+#define PF_ALARM_LOG (LOG_STATE_ON)
+#endif
+
+#ifndef PF_AL_BUF_LOG
+#define PF_AL_BUF_LOG (LOG_STATE_ON)
+#endif
+
+#ifndef PF_PNAL_LOG
+#define PF_PNAL_LOG (LOG_STATE_ON)
+#endif
+
+#ifndef PNET_LOG
+#define PNET_LOG (LOG_STATE_ON)
+#endif
 
 #endif /* PNET_OPTIONS_H */

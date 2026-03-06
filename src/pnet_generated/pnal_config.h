@@ -5,7 +5,11 @@
 
 typedef struct pnal_cfg
 {
-   uint32_t dummy;
+   struct
+   {
+      uint32_t prio;
+      uint32_t stack_size;
+   } bg_worker_thread;
 } pnal_cfg_t;
 
 #endif /* PNAL_CONFIG_H */

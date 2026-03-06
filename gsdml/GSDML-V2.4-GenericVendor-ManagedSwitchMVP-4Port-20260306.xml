@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GSDML xmlns="http://www.profibus.com/GSDML/2003/11/DeviceProfile"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.profibus.com/GSDML/2003/11/DeviceProfile GSDML-DeviceProfile-V2.4.xsd"
+       SchemaVersion="2.4"
+       ProfileHeaderVersion="1.0"
+       CreationDate="2026-03-06"
+       ModificationDate="2026-03-06"
+       VendorName="GenericVendor"
+       VendorID="0xFEED">
+
+  <ProfileHeader>
+    <ProfileIdentification>PROFINET Device Profile</ProfileIdentification>
+    <ProfileRevision>1.0</ProfileRevision>
+    <ProfileName>ManagedSwitchMVP4Port</ProfileName>
+    <ProfileSource>p-net-eth-switch</ProfileSource>
+  </ProfileHeader>
+
+  <DeviceIdentity VendorID="0xFEED" DeviceID="0xBE01" />
+
+  <DeviceFunction>
+    <Family MainFamily="Network Components" ProductFamily="Managed Switch" />
+  </DeviceFunction>
+
+  <ApplicationProcess>
+    <DeviceAccessPointList>
+      <DeviceAccessPointItem ID="DAP1"
+                             PNIO_Version="V2.4"
+                             ModuleIdentNumber="0x00000001"
+                             PhysicalSlots="0..0"
+                             MinDeviceInterval="32"
+                             DNS_CompatibleName="managed-switch-mvp-4port"
+                             ObjectUUID_LocalIndex="1"
+                             DeviceAccessSupported="true"
+                             MaxSupportedRecordSize="1024">
+        <ModuleInfo>
+          <Name TextId="TXT_DAP_NAME" />
+          <InfoText TextId="TXT_DAP_INFO" />
+          <VendorName Value="GenericVendor" />
+          <OrderNumber Value="PN-SWITCH-MVP-4P" />
+        </ModuleInfo>
+
+        <SubslotList>
+          <SubslotItem SubslotNumber="32768" TextId="TXT_SUBSLOT_IF" />
+          <SubslotItem SubslotNumber="32769" TextId="TXT_SUBSLOT_P1" />
+          <SubslotItem SubslotNumber="32770" TextId="TXT_SUBSLOT_P2" />
+          <SubslotItem SubslotNumber="32771" TextId="TXT_SUBSLOT_P3" />
+          <SubslotItem SubslotNumber="32772" TextId="TXT_SUBSLOT_P4" />
+        </SubslotList>
+
+        <SystemDefinedSubmoduleList>
+          <InterfaceSubmoduleItem ID="MVP4P_INTERFACE"
+                                  SubslotNumber="32768"
+                                  SubmoduleIdentNumber="0x00008000"
+                                  SupportedRT_Classes="RT_CLASS_1"
+                                  TextId="TXT_IF_NAME"
+                                  SupportedProtocols="LLDP"
+                                  DCP_HelloSupported="true">
+            <ApplicationRelations NumberOfAdditionalInputCR="0"
+                                  NumberOfAdditionalMulticastProviderCR="0"
+                                  NumberOfAdditionalOutputCR="0"
+                                  NumberOfMulticastConsumerCR="0"
+                                  PullModuleAlarmSupported="true"
+                                  StartupMode="Legacy" />
+          </InterfaceSubmoduleItem>
+
+          <PortSubmoduleItem ID="MVP4P_PORT1"
+                             SubmoduleIdentNumber="0x00008001"
+                             SubslotNumber="32769"
+                             TextId="TXT_PORT1_NAME"
+                             MAUType="1000BASETFD"
+                             MAUTypes="10 11 15 16 30"
+                             LinkStateDiagnosisCapability="Up+Down"
+                             PortDeactivationSupported="true" />
+
+          <PortSubmoduleItem ID="MVP4P_PORT2"
+                             SubmoduleIdentNumber="0x00008002"
+                             SubslotNumber="32770"
+                             TextId="TXT_PORT2_NAME"
+                             MAUType="1000BASETFD"
+                             MAUTypes="10 11 15 16 30"
+                             LinkStateDiagnosisCapability="Up+Down"
+                             PortDeactivationSupported="true" />
+
+          <PortSubmoduleItem ID="MVP4P_PORT3"
+                             SubmoduleIdentNumber="0x00008003"
+                             SubslotNumber="32771"
+                             TextId="TXT_PORT3_NAME"
+                             MAUType="1000BASETFD"
+                             MAUTypes="10 11 15 16 30"
+                             LinkStateDiagnosisCapability="Up+Down"
+                             PortDeactivationSupported="true" />
+
+          <PortSubmoduleItem ID="MVP4P_PORT4"
+                             SubmoduleIdentNumber="0x00008004"
+                             SubslotNumber="32772"
+                             TextId="TXT_PORT4_NAME"
+                             MAUType="1000BASETFD"
+                             MAUTypes="10 11 15 16 30"
+                             LinkStateDiagnosisCapability="Up+Down"
+                             PortDeactivationSupported="true" />
+        </SystemDefinedSubmoduleList>
+      </DeviceAccessPointItem>
+    </DeviceAccessPointList>
+  </ApplicationProcess>
+
+  <ExternalTextList>
+    <PrimaryLanguage>
+      <Text TextId="TXT_DAP_NAME" Value="Managed Switch DAP (MVP 4-Port)" />
+      <Text TextId="TXT_DAP_INFO" Value="4-port gigabit switch MVP for scanner validation" />
+      <Text TextId="TXT_SUBSLOT_IF" Value="Interface" />
+      <Text TextId="TXT_SUBSLOT_P1" Value="Port 1" />
+      <Text TextId="TXT_SUBSLOT_P2" Value="Port 2" />
+      <Text TextId="TXT_SUBSLOT_P3" Value="Port 3" />
+      <Text TextId="TXT_SUBSLOT_P4" Value="Port 4" />
+      <Text TextId="TXT_IF_NAME" Value="PROFINET Interface" />
+      <Text TextId="TXT_PORT1_NAME" Value="Gigabit Port 1" />
+      <Text TextId="TXT_PORT2_NAME" Value="Gigabit Port 2" />
+      <Text TextId="TXT_PORT3_NAME" Value="Gigabit Port 3" />
+      <Text TextId="TXT_PORT4_NAME" Value="Gigabit Port 4" />
+    </PrimaryLanguage>
+  </ExternalTextList>
+
+</GSDML>
